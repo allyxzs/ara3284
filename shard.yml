@@ -1,0 +1,10 @@
+name: ara3284
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Papermaking Quote Builder — builds an honest papermaking quote from materials, bench time and margin (ARA 3284, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3284:
+    main: src/main.cr
