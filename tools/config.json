@@ -1,0 +1,33 @@
+{
+ "n": 3284,
+ "name": "Papermaking Quote Builder",
+ "function": "builds an honest papermaking quote from materials, bench time and margin",
+ "palette": "#fda4af",
+ "layout": "dial",
+ "port": 32840,
+ "defaults": [
+  52.0,
+  1.83,
+  35.0,
+  30.0
+ ],
+ "result": [
+  150.87,
+  64.05,
+  116.05,
+  75.43
+ ],
+ "inputs": [
+  "Material cost",
+  "Bench hours",
+  "Hourly rate",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Quote total",
+  "Labour",
+  "Subtotal before margin",
+  "50% deposit"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M32 12 H82 L98 30 V106 H32Z M82 12 V30 H98\" fill=\"#fda4af\" opacity=\".9\"/></svg>"
+}
